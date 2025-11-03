@@ -1,5 +1,14 @@
 # CampusCoffee (WS 25/26)
 
+## Abgabe
+curl --header "Content-Type: application/json" --request POST --data '{"name":"Bäckerei Kohlmann","description":"Bäckerei mit vielen leckereien","type":"BAKERY","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}' http://localhost:8080/api/pos
+Response:
+{"id":5,"createdAt":"2025-11-03T20:38:07.966856659","updatedAt":"2025-11-03T20:38:07.966856659","name":"Bäckerei Kohlmann","description":"Bäckerei mit vielen leckereien","type":"BAKERY","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}
+
+ curl http://localhost:8080/api/pos
+ Response:
+[{"id":1,"createdAt":"2025-11-03T20:31:18.918047","updatedAt":"2025-11-03T20:31:18.918047","name":"Schmelzpunkt","description":"Great waffles","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"90","postalCode":69117,"city":"Heidelberg"},{"id":2,"createdAt":"2025-11-03T20:31:18.977726","updatedAt":"2025-11-03T20:31:18.977726","name":"Bäcker Görtz ","description":"Walking distance to lecture hall","type":"BAKERY","campus":"INF","street":"Berliner Str.","houseNumber":"43","postalCode":69120,"city":"Heidelberg"},{"id":3,"createdAt":"2025-11-03T20:31:18.990685","updatedAt":"2025-11-03T20:31:18.990685","name":"Café Botanik","description":"Outdoor seating available","type":"CAFETERIA","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"304","postalCode":69120,"city":"Heidelberg"},{"id":4,"createdAt":"2025-11-03T20:31:19.002933","updatedAt":"2025-11-03T20:31:19.002933","name":"New Vending Machine","description":"Use only in case of emergencies","type":"VENDING_MACHINE","campus":"BERGHEIM","street":"Teststraße","houseNumber":"99a","postalCode":12345,"city":"Other City"},{"id":5,"createdAt":"2025-11-03T20:38:07.966857","updatedAt":"2025-11-03T20:38:07.966857","name":"Bäckerei Kohlmann","description":"Bäckerei mit vielen leckereien","type":"BAKERY","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}]
+
 ## Prerequisites
 
 * Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) or a compatible open-source alternative such as [Rancher Desktop](https://rancherdesktop.io/).
